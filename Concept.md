@@ -1,12 +1,136 @@
-<html>
-<body>
-<!--StartFragment--><h2 style="font: 700 22px / 32px quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; margin: 32px 0px 16px; color: rgb(15, 17, 21); letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="font-weight: inherit;"><span class="">Группа экспертов</span></strong></h2><div class="ds-scroll-area ds-scroll-area--show-on-focus-within ds-scroll-area--enabled _1210dd7 c03cafe9" style="--dsl-scroll-area-gutters-disappear-delay: 1s; z-index: 0; position: relative; overflow: auto; scrollbar-width: none; color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; --container-height: 185px;"><div class="ds-scroll-area__gutters" style="--dsl-scroll-area-scrollbar-bg: #e5e5e5; --dsl-scroll-area-scrollbar-hover: #d4d4d4; pointer-events: none; z-index: 1000; transition: opacity 0.1s ease-out 1s; opacity: 1 !important; display: block; --container-height: 185px; position: sticky; top: 0px; left: 0px; right: 0px; width: 752px; height: 0px;"><div class="ds-scroll-area__horizontal-gutter" style="position: absolute; left: 0px; right: 0px; display: block; top: 171px; height: 8px;"></div><div class="ds-scroll-area__vertical-gutter" style="position: absolute; right: 3px; top: 3px; bottom: -182px; width: 8px;"></div></div>
-Эксперт | Роль
--- | --
-Вы (автор) | Автор идей, оценка реализуемости
-Одногруппник 1 (Алекс) | Техническая экспертиза
-Одногруппник 2 (Мария) | Анализ рынка и пользователей
+# Concept
 
-</div><hr style="background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0.1); border-width: medium; border-style: none; border-color: currentcolor; border-image: none; height: 1px; margin: 32px 0px; display: block; font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h2 style="font: 700 22px / 32px quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; margin: 32px 0px 16px; color: rgb(15, 17, 21); letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="font-weight: inherit;"><span class="">Победитель</span></strong></h2><p class="ds-markdown-paragraph" style="margin: 16px 0px; color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="font-weight: 600;"><span class="">Идея 1. Центр поддержки бизнеса</span></strong><span class=""><span> </span>— средний балл<span> </span></span><strong style="font-weight: 600;"><span class="">3.81</span></strong><span class="">.</span></p><p class="ds-markdown-paragraph" style="margin: 16px 0px; color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="font-weight: 600;"><span class="">Почему:</span></strong></p><ul style="margin: 16px 0px; padding-left: 18px; color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li><p class="ds-markdown-paragraph" style="margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;"><span class="">Наивысшая потребность и рынок (по 4.67).</span></p></li><li style="margin-top: 6px;"><p class="ds-markdown-paragraph" style="margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;"><span class="">Лучшая реализуемость (4.00) — MVP на сайте и ручных консультациях.</span></p></li><li style="margin-top: 6px;"><p class="ds-markdown-paragraph" style="margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;"><span class="">Лучшие технологии (4.33) — React + Django + PostgreSQL.</span></p></li><li style="margin-top: 6px;"><p class="ds-markdown-paragraph" style="margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;"><span class="">Самые управляемые риски (3.00).</span></p></li></ul><p class="ds-markdown-paragraph" style="margin: 16px 0px; color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="font-weight: 600;"><span class="">Что учесть из комментариев:</span></strong></p><ul style="margin: 16px 0px; padding-left: 18px; color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li><p class="ds-markdown-paragraph" style="margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;"><span class="">Слабая монетизация (3.33) → добавить подписку и пакеты услуг.</span></p></li><li style="margin-top: 6px;"><p class="ds-markdown-paragraph" style="margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;"><span class="">Высокая конкуренция (2.67) → чёткое УТП: «сопровождение до результата», а не просто консультация.</span></p></li><li style="margin-top: 6px;"><p class="ds-markdown-paragraph" style="margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;"><span class="">Юридические риски → партнёр-юрист и дисклеймеры.</span></p></li></ul><p class="ds-markdown-paragraph" style="margin: 16px 0px; color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="font-weight: 600;"><span class="">Итог:</span></strong><span class=""><span> </span>идея-победитель —<span> </span></span><strong style="font-weight: 600;"><span class="">Центр поддержки бизнеса</span></strong><span class="">, с доработкой монетизации и УТП.</span></p><!--EndFragment-->
-</body>
-</html>
+## Концепция проекта «Центр поддержки бизнеса»
+
+Сопровождение бизнеса: гранты, налоги, отчётность
+
+---
+
+## Проблема
+
+- **68 %** предпринимателей не знают о доступных мерах поддержки.
+- **74 %** боятся ошибок в налогах и отчётности.
+- Тратят **10–15 часов в месяц** на поиск информации и разбор законов.
+- Нет штатного юриста и бухгалтера у большинства МСП.
+
+## Решение
+
+- **Единое окно:** подбор грантов, субсидий и мер поддержки под профиль бизнеса.
+- **Помощь с заявками:** шаблоны, чек-листы, сопровождение до результата.
+- **Налоговые консультации:** режимы, платежи, отчётность, взаимодействие с ФНС.
+- **Обучение:** вебинары, гайды, разборы типовых ситуаций.
+- **Сопровождение:** подписка на постоянную поддержку.
+
+---
+
+## Цель (SMART)
+
+**За 12 месяцев:** привлечь **500 клиентов** на подписку, выручка **5 млн ₽/мес**, средний чек **10 000 ₽/мес**.
+
+---
+
+## Аудитория
+
+- **МСП:** микробизнес, ИП, самозанятые.
+- **Стартапы:** на этапе запуска и роста.
+- **Партнёры:** центры «Мой бизнес», банки, бухгалтерские фирмы.
+
+---
+
+## Ключевой результат (что получит пользователь)
+
+- Экономия времени: **10–15 часов в месяц**.
+- Доступ к грантам и субсидиям, о которых не знал.
+- Уверенность в налогах и отчётности без штатного бухгалтера.
+- Сопровождение до получения результата.
+
+---
+
+## Устав
+
+| Параметр | Значение |
+|---|---|
+| **Название проекта** | Центр поддержки бизнеса |
+| **Менеджер** | Кареян А.К. |
+| **Заказчик** | МСП, ИП, стартапы |
+| **Сроки** | MVP — 2–3 мес.; релиз 2 — +3–4 мес.; далее 12 мес. |
+| **Бюджет (прибл.)** | 1.5–2 млн ₽ на MVP (разработка, юрист, маркетинг) |
+
+---
+
+## Классификация и ограничения
+
+### Классификация по шести принципам
+
+| Принцип | Значение |
+|---|---|
+| **Масштаб** | Средний (регион → РФ → СНГ) |
+| **Сложность** | Средняя (юридическая экспертиза + IT) |
+| **Сроки** | Средние (MVP 2–3 мес.) |
+| **Класс** | Малый/средний бизнес-проект |
+| **Вид** | Сервисный + IT-проект |
+| **Тип** | Гибридный (продукт + услуги) |
+
+### Ограничения по треугольнику
+
+- **Объём:** подбор грантов, консультации, шаблоны, обучение.
+- **Сроки:** MVP за 2–3 месяца.
+- **Стоимость:** 1.5–2 млн ₽ на MVP.
+
+**Важнее всего:** **объём** — качество консультаций и полнота базы грантов. Сроки и стоимость можно сдвинуть, но без качества идея теряет смысл.
+
+### Рамка управления
+
+**Гибрид (PMBOK + Agile).**
+- **PMBOK** — для устава, бюджета, сроков, рисков.
+- **Agile** — для разработки сайта и базы грантов (спринты по 2 недели).
+- **Почему:** юридическая часть требует строгого планирования, IT-часть — гибкости.
+
+---
+
+## Экономика проекта
+
+### Точка безубыточности
+
+Формула: **x = a / (s − b)**
+
+| Параметр | Значение |
+|---|---|
+| **a** — фиксированные расходы | 300 000 ₽/мес |
+| **s** — цена подписки | 10 000 ₽/мес |
+| **b** — переменные издержки | 2 000 ₽/мес |
+| **x** — объём продаж | **38 подписок/мес** |
+
+**Вывод:** нужно **38 клиентов** на подписке, чтобы покрыть расходы. При 500 клиентах — устойчивая прибыль.
+
+### NPV проекта
+
+Формула: **NPV = Σ CFt / (1+r)^t − I0**
+
+| Параметр | Значение |
+|---|---|
+| **I0** — начальные инвестиции | 2 000 000 ₽ |
+| **r** — ставка дисконтирования | 15 % |
+| **Горизонт** | 3 года |
+| **CF1** | 1 200 000 ₽ |
+| **CF2** | 3 600 000 ₽ |
+| **CF3** | 6 000 000 ₽ |
+
+**Расчёт:**
+- CF1 / (1.15)^1 = 1 043 478 ₽
+- CF2 / (1.15)^2 = 2 722 117 ₽
+- CF3 / (1.15)^3 = 3 945 000 ₽
+- **Сумма PV = 7 710 595 ₽**
+- **NPV = 7 710 595 − 2 000 000 = 5 710 595 ₽**
+
+### Вывод
+
+- **NPV = 5 710 595 ₽ > 0** — проект экономически привлекателен.
+- **Точка безубыточности — 38 подписок/мес** — достижимо.
+- **При 500 клиентах** — выручка 5 млн ₽/мес, срок окупаемости ~1.5 года.
+
+**Итог:** идея экономически привлекательна, объём продаж для безубыточности реалистичен.
+
+---
+
+*Статус: черновик. Расчёты можно уточнить после MVP.*
